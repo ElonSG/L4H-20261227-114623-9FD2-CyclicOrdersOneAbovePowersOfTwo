@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-114623-9FD2-CyclicOrdersOneAbovePowersOfTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "aa6ed03501778e41d6d257a8d4d44ca1bd9d1d10035e3c55b2d51acbbf083f79",
+      "source": {
+        "revision": "fa4fed257eeec933446390b2ee7a2166878def1b",
+        "path": "README.md",
+        "sha256": "e928c4247632568cbd6733467a4f01efe6d249d7025ed1fb4bfad8ed841ae748",
+        "authors": [
+          "Z. A. K."
+        ],
+        "locator": "MathOverflow question 452005, first revision, opening paragraph and displayed question immediately following it.",
+        "prior_credit": "Z. A. K. asked the question on MathOverflow. Tibor Szele gave the group criterion. Keith Conrad explains it, and RasmusRahbekOestergaard-New formalized it in ErdosMath. The comment by ho boon suan points out the necessary squarefreeness. In Open Math Agents, bigdegenenergy proved a special case for products of two primes. derek1403 registered that lemma. It leaves open how often this case occurs."
+      },
+      "reading": {
+        "en": {
+          "statement": "A positive integer $m$ is a cyclic number if every group of order $m$ is cyclic. Equivalently, $\\gcd(m,\\varphi(m))=1$, where $\\varphi$ is Euler’s totient function. Are there infinitely many distinct cyclic numbers of the form $m=2^n+1$ with $n$ a nonnegative integer?",
+          "title": "Are infinitely many cyclic numbers one more than a power of two?",
+          "value": "Every Fermat prime qualifies. Allowing all exponents also admits composite orders such as thirty-three. Are there infinitely many distinct cyclic orders of the required form?"
+        },
+        "zh": {
+          "statement": "若每个 $m$ 阶群都是循环群，则称正整数 $m$ 为循环数。等价地，$\\gcd(m,\\varphi(m))=1$，其中 $\\varphi$ 为欧拉函数。形如 $m=2^n+1$ 的循环数是否有无穷多个？这里 $n$ 取非负整数，按不同的 $m$ 计数。",
+          "title": "比二的幂大一的循环数是否有无穷多个？",
+          "value": "每个费马素数都符合条件。允许所有非负整数作指数后，三十三这样的合数也符合条件。满足要求的不同整数是否有无穷多个？"
+        }
+      }
+    }
+  }
 }
