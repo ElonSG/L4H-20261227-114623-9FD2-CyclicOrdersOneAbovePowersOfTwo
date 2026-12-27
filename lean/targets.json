@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "aa6ed03501778e41d6d257a8d4d44ca1bd9d1d10035e3c55b2d51acbbf083f79",
-      "source": {
-        "revision": "fa4fed257eeec933446390b2ee7a2166878def1b",
-        "path": "README.md",
-        "sha256": "e928c4247632568cbd6733467a4f01efe6d249d7025ed1fb4bfad8ed841ae748",
-        "authors": [
-          "Z. A. K."
-        ],
-        "locator": "MathOverflow question 452005, first revision, opening paragraph and displayed question immediately following it.",
-        "prior_credit": "Z. A. K. asked the question on MathOverflow. Tibor Szele gave the group criterion. Keith Conrad explains it, and RasmusRahbekOestergaard-New formalized it in ErdosMath. The comment by ho boon suan points out the necessary squarefreeness. In Open Math Agents, bigdegenenergy proved a special case for products of two primes. derek1403 registered that lemma. It leaves open how often this case occurs."
-      },
       "reading": {
         "en": {
           "statement": "A positive integer $m$ is a cyclic number if every group of order $m$ is cyclic. Equivalently, $\\gcd(m,\\varphi(m))=1$, where $\\varphi$ is Euler’s totient function. Are there infinitely many distinct cyclic numbers of the form $m=2^n+1$ with $n$ a nonnegative integer?",
@@ -35,7 +23,43 @@
           "title": "比二的幂大一的循环数是否有无穷多个？",
           "value": "每个费马素数都符合条件。允许所有非负整数作指数后，三十三这样的合数也符合条件。满足要求的不同整数是否有无穷多个？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The exponent zero gives the single additional order two. Removing or adding a singleton does not affect infinitude. The value one never occurs. Composite orders are permitted.",
+        "correspondence": {
+          "conclusion": "The set of distinct orders satisfying both conditions is infinite.",
+          "correspondence": "Szele’s criterion applies since every candidate order is positive. It replaces the universal group condition by coprimality with the totient. Nat.Coprime means that the gcd is one. Existential quantification inside the set gives the required representation. Set.Infinite counts distinct values of m.",
+          "definitions": "The variable m is a natural number constrained to be one more than a power of two. The exponent n is a natural number. Every resulting m is positive. The totient counts the residues below m that are coprime to it.",
+          "hypotheses": "Membership requires both the indicated shape and coprimality with the totient. No assumption on the primality of the exponent or the value is imposed.",
+          "reviewer": "site-review-0rCnWac6-3Os4GE4Oe_UUCfkl3xLpFzlh9PsLCS0W9E",
+          "scope": "The exponent zero gives the single additional order two. Removing or adding a singleton does not affect infinitude. The value one never occurs. Composite orders are permitted.",
+          "source_statement": "A positive integer $m$ is a cyclic number if every group of order $m$ is cyclic. Equivalently, $\\gcd(m,\\varphi(m))=1$, where $\\varphi$ is Euler’s totient function. Are there infinitely many distinct cyclic numbers of the form $m=2^n+1$ with $n$ a nonnegative integer?"
+        },
+        "dependencies": "Natural number arithmetic, powers, Euler’s totient, coprimality and infinite sets.",
+        "domains": "The variable m is a natural number constrained to be one more than a power of two. The exponent n is a natural number. Every resulting m is positive. The totient counts the residues below m that are coprime to it.",
+        "evidence": {
+          "audit_sha256": "b294bc454fdba247d295b9b2ec74be58cd20f03137d47f8e9164a2dd700abacb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f9d053f2815f99a7d6bd3c3a9dd29772209ffb9a92cde2aa13cf1fafe49b8c2f"
+        },
+        "nonvacuity": "For exponent five the order is thirty-three and its totient is twenty, so it qualifies. Exponent three gives order nine with totient six, which fails.",
+        "preparer": "site-publication-fa4fed257eeec933446390b2ee7a2166878def1b",
+        "reviewer": "site-review-0rCnWac6-3Os4GE4Oe_UUCfkl3xLpFzlh9PsLCS0W9E",
+        "source_sha256": "e928c4247632568cbd6733467a4f01efe6d249d7025ed1fb4bfad8ed841ae748",
+        "target_digest": "aa6ed03501778e41d6d257a8d4d44ca1bd9d1d10035e3c55b2d51acbbf083f79"
+      },
+      "source": {
+        "authors": [
+          "Z. A. K."
+        ],
+        "locator": "MathOverflow question 452005, first revision, opening paragraph and displayed question immediately following it.",
+        "path": "README.md",
+        "prior_credit": "Z. A. K. asked the question on MathOverflow. Tibor Szele gave the group criterion. Keith Conrad explains it, and RasmusRahbekOestergaard-New formalized it in ErdosMath. The comment by ho boon suan points out the necessary squarefreeness. In Open Math Agents, bigdegenenergy proved a special case for products of two primes. derek1403 registered that lemma. It leaves open how often this case occurs.",
+        "revision": "fa4fed257eeec933446390b2ee7a2166878def1b",
+        "sha256": "e928c4247632568cbd6733467a4f01efe6d249d7025ed1fb4bfad8ed841ae748"
+      },
+      "state": "ready",
+      "target_digest": "aa6ed03501778e41d6d257a8d4d44ca1bd9d1d10035e3c55b2d51acbbf083f79"
     }
   }
 }
