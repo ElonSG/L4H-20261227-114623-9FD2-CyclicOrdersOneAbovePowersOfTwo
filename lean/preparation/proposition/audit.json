@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The smallest value is two and order one cannot occur.",
+      "clause": "order",
+      "conclusion": "The type of the order matches the positive integer domain after imposing the shape.",
+      "definitions": "The representation as a positive power of two plus one forces a positive order.",
+      "dependencies": "Ordinary natural number powers and addition preserve positivity.",
+      "hypotheses": "Every relevant order is eligible for the positive-order cyclicity theorem.",
+      "nonvacuity": "At exponent five the positive order thirty-three is a member.",
+      "quantifiers": "The set binds each natural order separately and counts distinct orders.",
+      "scope_and_credit": "The opening sentence and displayed question both use the same integer order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order two the characterization applies without any exception.",
+      "clause": "cyclic",
+      "conclusion": "The checked theorem gives both directions between universal cyclicity and the arithmetic test.",
+      "definitions": "Each finite cyclic group of that order is isomorphic to the additive residues modulo the order.",
+      "dependencies": "Szele's theorem is checked from the pinned ErdosMath module; Conrad gives the mathematical equivalence.",
+      "hypotheses": "The group cardinality hypothesis is exactly equality to the order under investigation.",
+      "nonvacuity": "Order thirty-three meets the test although thirty-three is composite.",
+      "quantifiers": "At a fixed positive order the external theorem quantifies over all finite groups.",
+      "scope_and_credit": "The first sentence of the fixed revision uses uniqueness of the cyclic group up to isomorphism.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Nine fails the test because its totient is six.",
+      "clause": "test",
+      "conclusion": "The test accepts exactly the cyclic orders by the checked criterion.",
+      "definitions": "Nat.Coprime means natural gcd equal to one, with the ordinary Euler totient.",
+      "dependencies": "The exact arithmetic test and the group criterion were both compiled.",
+      "hypotheses": "The order is positive and no primality condition is imposed.",
+      "nonvacuity": "Thirty-three passes because its totient is twenty and their gcd is one.",
+      "quantifiers": "For each candidate order the test compares it with its own totient.",
+      "scope_and_credit": "This is the arithmetic characterization in the fixed first paragraph.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Exponent zero gives just order two, and Lean proves that dropping it preserves infinitude.",
+      "clause": "powers",
+      "conclusion": "The existential condition precisely selects the specified exponential sequence.",
+      "definitions": "The expression raises two to that exponent and then adds one.",
+      "dependencies": "The finite-singleton removal lemma establishes exponent-boundary invariance.",
+      "hypotheses": "There is no restriction on the primality of either the exponent or the order.",
+      "nonvacuity": "Exponents three and five yield the exact checked values nine and thirty-three.",
+      "quantifiers": "One natural exponent witness is required for each candidate order.",
+      "scope_and_credit": "The displayed question uses the same expression; the submitted reading makes the zero convention explicit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Including or excluding the exponent-zero value leaves the same infinitude claim.",
+      "clause": "infinite",
+      "conclusion": "This is the positive alternative of the author's question; its negation gives finite occurrence.",
+      "definitions": "Set.Infinite applies to the subset meeting both shape and cyclicity conditions.",
+      "dependencies": "The exact target compiles and Lean derives its group-theoretic equivalent.",
+      "hypotheses": "Changing either criterion can alter the selected set, aside from the verified singleton change.",
+      "nonvacuity": "The candidate set includes both a prime and the composite cyclic order thirty-three.",
+      "quantifiers": "The conclusion is about infinitely many distinct values of the candidate order.",
+      "scope_and_credit": "Z. A. K. posed this precise question; the external reductions still require separate infinitude hypotheses.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f9d053f2815f99a7d6bd3c3a9dd29772209ffb9a92cde2aa13cf1fafe49b8c2f",
+  "repository": "lean4human/L4H-20261227-114623-9FD2-CyclicOrdersOneAbovePowersOfTwo",
+  "reviewer_operation": "site-review-0rCnWac6-3Os4GE4Oe_UUCfkl3xLpFzlh9PsLCS0W9E",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The five clauses account for the candidate order, its group property, the equivalent gcd test, the exponential membership condition, and the infinitude of distinct orders. The downloaded original and both digests were checked. The group equivalence and exclusion of the exponent-zero singleton were independently compiled. The original closing conditional about Fermat primes is accounted for by its own point.",
+  "source_digest": "e928c4247632568cbd6733467a4f01efe6d249d7025ed1fb4bfad8ed841ae748",
+  "target_id": "proposition"
+}
