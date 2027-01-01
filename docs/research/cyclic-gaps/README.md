@@ -14,7 +14,7 @@ Start from the positive-step progression of candidate starting exponents. For sh
 
 ## Reproduce the kernel check
 
-Run the following from a Lake environment with Lean 4.35.0 and Mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679`. Give the path to this directory as the argument. The script copies the exact frozen target and verifies its digest before compiling it. Codex agents developed the progression argument and independently formalized its refinement into finite blocks. The four original modules and this note are available under CC BY 4.0. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Run the following from a Lake environment with Lean 4.35.0 and Mathlib at `56a005855ea17e0b0958f73ec801ae140b0a1679`. Give the path to this directory as the argument. The script copies the exact frozen target and verifies its digest before compiling it. Codex agents developed the progression argument and independently formalized its refinement into finite blocks. The Lean modules and reproduction script follow the repository Apache-2.0 license. The original text of this note is available under CC BY 4.0. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ```sh
 lake env sh /path/to/cyclic-gaps/check.sh /path/to/cyclic-gaps

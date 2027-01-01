@@ -5,7 +5,7 @@ note_dir=$(cd "$1" && pwd)
 topic_root=$(cd "$note_dir/../../.." && pwd)
 target="$topic_root/lean/targets/proposition/Target.lean"
 expected_digest=aa6ed03501778e41d6d257a8d4d44ca1bd9d1d10035e3c55b2d51acbbf083f79
-actual_digest=$(shasum -a 256 "$target" | cut -d ' ' -f 1)
+actual_digest=$(LC_ALL=C shasum -a 256 "$target" | cut -d ' ' -f 1)
 if [ "$actual_digest" != "$expected_digest" ]; then
     printf 'Unexpected frozen target digest %s\n' "$actual_digest" >&2
     exit 1
